@@ -9,7 +9,7 @@
 		"lint:lockfile": "lockfile-lint --path package-lock.json --type npm --allowed-hosts npm --allowed-schemes \"https:\""
 	},
 	"devDependencies": {
-		"@ui5/cli": "^5.0.0-alpha.14",
+		"@ui5/cli": "^5.0.0-alpha.16",
 		"lockfile-lint": "5.1.0"
 	}
 }
